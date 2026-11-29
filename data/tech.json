@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:35.417323",
+      "time": "2026-11-29T07:00:22.038783",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:35.547458",
+      "time": "2026-11-29T07:00:22.161516",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:35.900832",
+      "time": "2026-11-29T07:00:22.270542",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:36.040452",
+      "time": "2026-11-29T07:00:22.392027",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:36.308059",
+      "time": "2026-11-29T07:00:22.518555",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:36.721178",
+      "time": "2026-11-29T07:00:22.628068",
+      "heat": 750,
+      "category": "tech"
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source": "Hacker News",
+      "time": "2026-11-29T07:00:22.740260",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Sydney Fire Ant Infestation",
-      "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:37.055237",
+      "time": "2026-11-29T07:00:22.886920",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
-      "time": "2026-11-28T07:28:37.407086",
-      "heat": 600,
-      "category": "tech"
-    },
-    {
-      "title": "Citroën Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "source": "Hacker News",
-      "time": "2026-11-28T07:28:37.829969",
+      "time": "2026-11-29T07:00:23.223025",
       "heat": 550,
       "category": "tech"
     },
     {
-      "title": "sergeijang/windows-11-activator",
-      "url": "https://github.com/sergeijang/windows-11-activator",
+      "title": "neverresetbr/ICONIC-GDK-NVIDIA",
+      "url": "https://github.com/neverresetbr/ICONIC-GDK-NVIDIA",
       "source": "GitHub",
-      "time": "2026-11-28T07:28:38.552865",
-      "heat": 374,
+      "time": "2026-11-29T07:00:23.903492",
+      "heat": 27,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-11-28T07:28:38.553502"
+  "updated_at": "2026-11-29T07:00:24.017935"
 }

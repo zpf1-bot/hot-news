@@ -1,21 +1,4 @@
 {
-  "news": [
-    {
-      "title": "SecoteFiv29/polymarket-bot",
-      "url": "https://github.com/SecoteFiv29/polymarket-bot",
-      "source": "GitHub",
-      "time": "2026-11-28T07:28:38.552882",
-      "heat": 269,
-      "category": "tech"
-    },
-    {
-      "title": "adrianpanagiotou/hyperliquid-trading-bot",
-      "url": "https://github.com/adrianpanagiotou/hyperliquid-trading-bot",
-      "source": "GitHub",
-      "time": "2026-11-28T07:28:38.552886",
-      "heat": 266,
-      "category": "tech"
-    }
-  ],
-  "updated_at": "2026-11-28T07:28:38.553862"
+  "news": [],
+  "updated_at": "2026-11-29T07:00:24.019431"
 }
