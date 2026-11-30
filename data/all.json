@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
       "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.038783",
+      "time": "2026-11-30T07:49:10.959182",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
       "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.161516",
+      "time": "2026-11-30T07:49:11.052823",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.270542",
+      "time": "2026-11-30T07:49:11.141043",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.392027",
+      "time": "2026-11-30T07:49:11.221270",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
       "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.518555",
+      "time": "2026-11-30T07:49:11.306634",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
+      "title": "AttilaHuff/roblox-executor-x64",
+      "url": "https://github.com/AttilaHuff/roblox-executor-x64",
+      "source": "GitHub",
+      "time": "2026-11-30T07:49:12.399099",
+      "heat": 774,
+      "category": "tech"
+    },
+    {
+      "title": "syscall879/nsp-box-emulator-x64",
+      "url": "https://github.com/syscall879/nsp-box-emulator-x64",
+      "source": "GitHub",
+      "time": "2026-11-30T07:49:12.399111",
+      "heat": 764,
+      "category": "tech"
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.628068",
+      "time": "2026-11-30T07:49:11.381121",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.740260",
-      "heat": 700,
+      "title": "chunkbuffer/gemma-3-local-ai-win64",
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+      "source": "GitHub",
+      "time": "2026-11-30T07:49:12.399112",
+      "heat": 747,
       "category": "tech"
     },
     {
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "url": "https://github.com/petabyt/clanker-rkqemu",
-      "source": "Hacker News",
-      "time": "2026-11-29T07:00:22.886920",
-      "heat": 650,
-      "category": "tech"
-    },
-    {
-      "title": "People who refuse to let their gadgets die",
-      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-      "source": "Hacker News",
-      "time": "2026-11-29T07:00:23.036042",
-      "heat": 600,
-      "category": "tech"
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "source": "Hacker News",
-      "time": "2026-11-29T07:00:23.223025",
-      "heat": 550,
+      "title": "egretprairie62787/solana-bot-cli",
+      "url": "https://github.com/egretprairie62787/solana-bot-cli",
+      "source": "GitHub",
+      "time": "2026-11-30T07:49:12.399113",
+      "heat": 711,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-11-29T07:00:23.903597"
+  "updated_at": "2026-11-30T07:49:12.399198"
 }
