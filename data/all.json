@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
       "source": "Hacker News",
-      "time": "2026-11-30T07:49:10.959182",
+      "time": "2026-12-01T15:43:49.235087",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
       "source": "Hacker News",
-      "time": "2026-11-30T07:49:11.052823",
+      "time": "2026-12-01T15:43:49.379651",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
       "source": "Hacker News",
-      "time": "2026-11-30T07:49:11.141043",
+      "time": "2026-12-01T15:43:49.468076",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
       "source": "Hacker News",
-      "time": "2026-11-30T07:49:11.221270",
+      "time": "2026-12-01T15:43:49.590530",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
       "source": "Hacker News",
-      "time": "2026-11-30T07:49:11.306634",
+      "time": "2026-12-01T15:43:49.681517",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "AttilaHuff/roblox-executor-x64",
-      "url": "https://github.com/AttilaHuff/roblox-executor-x64",
-      "source": "GitHub",
-      "time": "2026-11-30T07:49:12.399099",
-      "heat": 774,
-      "category": "tech"
-    },
-    {
-      "title": "syscall879/nsp-box-emulator-x64",
-      "url": "https://github.com/syscall879/nsp-box-emulator-x64",
-      "source": "GitHub",
-      "time": "2026-11-30T07:49:12.399111",
-      "heat": 764,
-      "category": "tech"
-    },
-    {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
       "source": "Hacker News",
-      "time": "2026-11-30T07:49:11.381121",
+      "time": "2026-12-01T15:43:49.833675",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "chunkbuffer/gemma-3-local-ai-win64",
-      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
-      "source": "GitHub",
-      "time": "2026-11-30T07:49:12.399112",
-      "heat": 747,
+      "title": "Nuclear magnetic resonance on a single atom with a local probe",
+      "url": "https://www.nature.com/articles/s41467-026-78801-5",
+      "source": "Hacker News",
+      "time": "2026-12-01T15:43:49.961836",
+      "heat": 700,
       "category": "tech"
     },
     {
-      "title": "egretprairie62787/solana-bot-cli",
-      "url": "https://github.com/egretprairie62787/solana-bot-cli",
-      "source": "GitHub",
-      "time": "2026-11-30T07:49:12.399113",
-      "heat": 711,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "source": "Hacker News",
+      "time": "2026-12-01T15:43:50.076419",
+      "heat": 650,
+      "category": "tech"
+    },
+    {
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "source": "Hacker News",
+      "time": "2026-12-01T15:43:50.204076",
+      "heat": 600,
+      "category": "tech"
+    },
+    {
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "source": "Hacker News",
+      "time": "2026-12-01T15:43:50.353494",
+      "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-11-30T07:49:12.399198"
+  "updated_at": "2026-12-01T15:43:51.683046"
 }
