@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:26.597870",
+      "time": "2026-12-04T00:51:11.477314",
+      "heat": 1000,
+      "category": "tech"
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "Hacker News",
+      "time": "2026-12-04T00:51:11.562339",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:26.712194",
+      "time": "2026-12-04T00:51:11.656987",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Apple honors Warren Buffett on their homepage",
-      "url": "https://www.apple.com",
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:26.810770",
+      "time": "2026-12-04T00:51:11.744323",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:26.914146",
+      "time": "2026-12-04T00:51:11.832289",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:27.013631",
+      "time": "2026-12-04T00:51:11.916417",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:27.135058",
+      "time": "2026-12-04T00:51:12.001576",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Truss: A programming language optimized for agent-written software",
-      "url": "https://github.com/finiteloop/truss",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:27.379795",
+      "time": "2026-12-04T00:51:12.097061",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "source": "GitHub",
-      "time": "2026-12-02T21:17:29.152309",
-      "heat": 626,
-      "category": "tech"
-    },
-    {
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:27.525544",
+      "time": "2026-12-04T00:51:12.185164",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
       "source": "Hacker News",
-      "time": "2026-12-02T21:17:27.625477",
+      "time": "2026-12-04T00:51:12.287882",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-02T21:17:29.152980"
+  "updated_at": "2026-12-04T00:51:13.231086"
 }

@@ -1,13 +1,4 @@
 {
-  "news": [
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "source": "Hacker News",
-      "time": "2026-12-02T21:17:26.491532",
-      "heat": 1000,
-      "category": "tech"
-    }
-  ],
-  "updated_at": "2026-12-02T21:17:29.153348"
+  "news": [],
+  "updated_at": "2026-12-04T00:51:13.231354"
 }
