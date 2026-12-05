@@ -1,4 +1,53 @@
 {
-  "news": [],
-  "updated_at": "2026-12-04T00:51:13.231354"
+  "news": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "time": "2026-12-05T07:20:06.389686",
+      "heat": 800,
+      "category": "tech"
+    },
+    {
+      "title": "Oiltheexemplify/ai-crypto-signals",
+      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+      "source": "GitHub",
+      "time": "2026-12-05T07:20:08.797545",
+      "heat": 159,
+      "category": "tech"
+    },
+    {
+      "title": "ObsidianPacker/crypto-grid-bot",
+      "url": "https://github.com/ObsidianPacker/crypto-grid-bot",
+      "source": "GitHub",
+      "time": "2026-12-05T07:20:08.797551",
+      "heat": 147,
+      "category": "tech"
+    },
+    {
+      "title": "DiamondGrackle/crypto-arbitrage-scanner",
+      "url": "https://github.com/DiamondGrackle/crypto-arbitrage-scanner",
+      "source": "GitHub",
+      "time": "2026-12-05T07:20:08.797552",
+      "heat": 145,
+      "category": "tech"
+    },
+    {
+      "title": "chordloadercleanse/crypto-wallet-recovery",
+      "url": "https://github.com/chordloadercleanse/crypto-wallet-recovery",
+      "source": "GitHub",
+      "time": "2026-12-05T07:20:08.797558",
+      "heat": 142,
+      "category": "tech"
+    },
+    {
+      "title": "NeutronManagerTempo/crypto-portfolio-tracker",
+      "url": "https://github.com/NeutronManagerTempo/crypto-portfolio-tracker",
+      "source": "GitHub",
+      "time": "2026-12-05T07:20:08.797559",
+      "heat": 138,
+      "category": "tech"
+    }
+  ],
+  "updated_at": "2026-12-05T07:20:08.798703"
 }

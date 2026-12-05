@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:11.477314",
+      "time": "2026-12-05T07:20:05.589299",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:11.562339",
+      "time": "2026-12-05T07:20:05.800779",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:11.656987",
+      "time": "2026-12-05T07:20:05.923890",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:11.744323",
+      "time": "2026-12-05T07:20:06.201765",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:11.832289",
-      "heat": 800,
-      "category": "tech"
-    },
-    {
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "source": "Hacker News",
-      "time": "2026-12-04T00:51:11.916417",
+      "time": "2026-12-05T07:20:06.663258",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:12.001576",
+      "time": "2026-12-05T07:20:06.826308",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:12.097061",
+      "time": "2026-12-05T07:20:06.985720",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:12.185164",
+      "time": "2026-12-05T07:20:07.260189",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
       "source": "Hacker News",
-      "time": "2026-12-04T00:51:12.287882",
+      "time": "2026-12-05T07:20:07.464834",
       "heat": 550,
+      "category": "tech"
+    },
+    {
+      "title": "naziraseraezra/Gta6-port",
+      "url": "https://github.com/naziraseraezra/Gta6-port",
+      "source": "GitHub",
+      "time": "2026-12-05T07:20:08.797533",
+      "heat": 319,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-04T00:51:13.231086"
+  "updated_at": "2026-12-05T07:20:08.798353"
 }
