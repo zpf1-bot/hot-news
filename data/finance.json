@@ -1,13 +1,21 @@
 {
   "news": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "Hacker News",
-      "time": "2026-12-06T07:06:59.733022",
-      "heat": 900,
+      "time": "2026-12-07T07:43:54.345345",
+      "heat": 650,
+      "category": "tech"
+    },
+    {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News",
+      "time": "2026-12-07T07:43:54.458054",
+      "heat": 600,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-06T07:07:01.734864"
+  "updated_at": "2026-12-07T07:43:55.606931"
 }

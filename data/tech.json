@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
       "source": "Hacker News",
-      "time": "2026-12-06T07:06:59.491625",
+      "time": "2026-12-07T07:43:53.529243",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
-      "time": "2026-12-06T07:06:59.581348",
+      "time": "2026-12-07T07:43:53.609448",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "title": "The software industry was built on a capability gap that no longer exists",
+      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
       "source": "Hacker News",
-      "time": "2026-12-06T07:06:59.864547",
+      "time": "2026-12-07T07:43:53.691501",
+      "heat": 900,
+      "category": "tech"
+    },
+    {
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "source": "Hacker News",
+      "time": "2026-12-07T07:43:53.796077",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "source": "Hacker News",
-      "time": "2026-12-06T07:07:00.007838",
+      "time": "2026-12-07T07:43:53.883813",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
       "source": "Hacker News",
-      "time": "2026-12-06T07:07:00.115786",
+      "time": "2026-12-07T07:43:54.092837",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
       "source": "Hacker News",
-      "time": "2026-12-06T07:07:00.291329",
+      "time": "2026-12-07T07:43:54.218773",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
       "source": "Hacker News",
-      "time": "2026-12-06T07:07:00.435273",
-      "heat": 650,
-      "category": "tech"
-    },
-    {
-      "title": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "source": "Hacker News",
-      "time": "2026-12-06T07:07:00.598197",
-      "heat": 600,
-      "category": "tech"
-    },
-    {
-      "title": "Pioneer Head Unit Animations",
-      "url": "https://github.com/youxufkhan/carozerra",
-      "source": "Hacker News",
-      "time": "2026-12-06T07:07:00.794664",
+      "time": "2026-12-07T07:43:54.549478",
       "heat": 550,
       "category": "tech"
     },
     {
-      "title": "atomsprout/vphone-windows",
-      "url": "https://github.com/atomsprout/vphone-windows",
+      "title": "SatMiner/satminer",
+      "url": "https://github.com/SatMiner/satminer",
       "source": "GitHub",
-      "time": "2026-12-06T07:07:01.734282",
-      "heat": 41,
+      "time": "2026-12-07T07:43:55.605906",
+      "heat": 114,
+      "category": "tech"
+    },
+    {
+      "title": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "source": "GitHub",
+      "time": "2026-12-07T07:43:55.605920",
+      "heat": 94,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-06T07:07:01.734713"
+  "updated_at": "2026-12-07T07:43:55.606580"
 }
