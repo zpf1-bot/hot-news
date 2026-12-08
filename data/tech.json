@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:53.529243",
+      "time": "2026-12-08T10:43:23.935916",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:53.609448",
+      "time": "2026-12-08T10:43:24.085721",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "The software industry was built on a capability gap that no longer exists",
-      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:53.691501",
+      "time": "2026-12-08T10:43:24.244705",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:53.796077",
+      "time": "2026-12-08T10:43:24.402658",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:53.883813",
+      "time": "2026-12-08T10:43:24.565518",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "url": "https://chetaslua.github.io/pelican-ride/",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:54.092837",
+      "time": "2026-12-08T10:43:24.719279",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:54.218773",
+      "time": "2026-12-08T10:43:24.874000",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
-      "time": "2026-12-07T07:43:54.549478",
+      "time": "2026-12-08T10:43:25.182349",
+      "heat": 600,
+      "category": "tech"
+    },
+    {
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "source": "Hacker News",
+      "time": "2026-12-08T10:43:25.333373",
       "heat": 550,
       "category": "tech"
     },
     {
-      "title": "SatMiner/satminer",
-      "url": "https://github.com/SatMiner/satminer",
+      "title": "veristack-ai/id-document-verification-api-javascript",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-javascript",
       "source": "GitHub",
-      "time": "2026-12-07T07:43:55.605906",
-      "heat": 114,
-      "category": "tech"
-    },
-    {
-      "title": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-      "url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-      "source": "GitHub",
-      "time": "2026-12-07T07:43:55.605920",
-      "heat": 94,
+      "time": "2026-12-08T10:43:26.303884",
+      "heat": 242,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-07T07:43:55.606580"
+  "updated_at": "2026-12-08T10:43:26.304536"
 }
