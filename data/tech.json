@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:23.935916",
+      "time": "2026-12-09T10:57:36.749787",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:24.085721",
+      "time": "2026-12-09T10:57:36.818645",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:24.244705",
+      "time": "2026-12-09T10:57:36.906802",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:24.402658",
+      "time": "2026-12-09T10:57:36.976303",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:24.565518",
+      "time": "2026-12-09T10:57:37.049638",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:24.719279",
+      "time": "2026-12-09T10:57:37.121845",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:24.874000",
-      "heat": 700,
+      "time": "2026-12-09T10:57:37.261823",
+      "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:25.182349",
+      "time": "2026-12-09T10:57:37.338228",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
-      "time": "2026-12-08T10:43:25.333373",
+      "time": "2026-12-09T10:57:37.410122",
       "heat": 550,
       "category": "tech"
     },
     {
-      "title": "veristack-ai/id-document-verification-api-javascript",
-      "url": "https://github.com/veristack-ai/id-document-verification-api-javascript",
+      "title": "antostanislav/LoL-League-of-Legend",
+      "url": "https://github.com/antostanislav/LoL-League-of-Legend",
       "source": "GitHub",
-      "time": "2026-12-08T10:43:26.303884",
-      "heat": 242,
+      "time": "2026-12-09T10:57:38.394934",
+      "heat": 111,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-08T10:43:26.304536"
+  "updated_at": "2026-12-09T10:57:38.395435"
 }
