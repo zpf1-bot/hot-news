@@ -1,13 +1,4 @@
 {
-  "news": [
-    {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "source": "Hacker News",
-      "time": "2026-12-09T10:57:37.194748",
-      "heat": 700,
-      "category": "tech"
-    }
-  ],
-  "updated_at": "2026-12-09T10:57:38.395640"
+  "news": [],
+  "updated_at": "2026-12-10T14:10:56.393709"
 }

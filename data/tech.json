@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:36.749787",
+      "time": "2026-12-10T14:10:54.181241",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:36.818645",
+      "time": "2026-12-10T14:10:54.362882",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:36.906802",
+      "time": "2026-12-10T14:10:54.465849",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "The 10 Levels of Shader Math",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:36.976303",
+      "time": "2026-12-10T14:10:54.577212",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:37.049638",
+      "time": "2026-12-10T14:10:54.728979",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:37.121845",
+      "time": "2026-12-10T14:10:54.871732",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:37.261823",
+      "time": "2026-12-10T14:10:55.006970",
+      "heat": 700,
+      "category": "tech"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "Hacker News",
+      "time": "2026-12-10T14:10:55.101594",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:37.338228",
+      "time": "2026-12-10T14:10:55.232419",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
       "source": "Hacker News",
-      "time": "2026-12-09T10:57:37.410122",
+      "time": "2026-12-10T14:10:55.373131",
       "heat": 550,
-      "category": "tech"
-    },
-    {
-      "title": "antostanislav/LoL-League-of-Legend",
-      "url": "https://github.com/antostanislav/LoL-League-of-Legend",
-      "source": "GitHub",
-      "time": "2026-12-09T10:57:38.394934",
-      "heat": 111,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-09T10:57:38.395435"
+  "updated_at": "2026-12-10T14:10:56.393423"
 }
