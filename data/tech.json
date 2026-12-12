@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:34.555127",
+      "time": "2026-12-12T14:34:45.686409",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:34.639631",
+      "time": "2026-12-12T14:34:45.800183",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:34.718587",
+      "time": "2026-12-12T14:34:45.952503",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:34.807718",
+      "time": "2026-12-12T14:34:46.065861",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:34.885706",
+      "time": "2026-12-12T14:34:46.178452",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
+      "title": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:34.964369",
+      "time": "2026-12-12T14:34:46.304508",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:35.049307",
+      "time": "2026-12-12T14:34:46.421625",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-      "source": "Hacker News",
-      "time": "2026-12-11T14:46:35.130377",
-      "heat": 650,
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "source": "GitHub",
+      "time": "2026-12-12T14:34:47.612920",
+      "heat": 633,
       "category": "tech"
     },
     {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "title": "Theorems That Scale",
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
       "source": "Hacker News",
-      "time": "2026-12-11T14:46:35.213094",
+      "time": "2026-12-12T14:34:46.657911",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "IPLisp: A Lisp 1.5 written in IPL-V",
-      "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-      "source": "Hacker News",
-      "time": "2026-12-11T14:46:35.298006",
-      "heat": 550,
+      "title": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "source": "GitHub",
+      "time": "2026-12-12T14:34:47.612930",
+      "heat": 250,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-11T14:46:36.029745"
+  "updated_at": "2026-12-12T14:34:47.613356"
 }
