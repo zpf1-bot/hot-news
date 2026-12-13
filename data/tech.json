@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:45.686409",
+      "time": "2026-12-13T13:02:14.619681",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:45.800183",
+      "time": "2026-12-13T13:02:14.720518",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:45.952503",
+      "time": "2026-12-13T13:02:14.812725",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:46.065861",
+      "time": "2026-12-13T13:02:14.891721",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "url": "https://github.com/plainprince/pwb",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:46.178452",
+      "time": "2026-12-13T13:02:14.974897",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "What the Old Internet Was and Why It Was Better",
-      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:46.304508",
+      "time": "2026-12-13T13:02:15.073957",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:46.421625",
+      "time": "2026-12-13T13:02:15.162912",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "source": "GitHub",
-      "time": "2026-12-12T14:34:47.612920",
-      "heat": 633,
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "time": "2026-12-13T13:02:15.240722",
+      "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Theorems That Scale",
-      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
       "source": "Hacker News",
-      "time": "2026-12-12T14:34:46.657911",
+      "time": "2026-12-13T13:02:15.325966",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "source": "GitHub",
-      "time": "2026-12-12T14:34:47.612930",
-      "heat": 250,
+      "title": "Periodic Table of Endangered Elements",
+      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+      "source": "Hacker News",
+      "time": "2026-12-13T13:02:15.410993",
+      "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-12T14:34:47.613356"
+  "updated_at": "2026-12-13T13:02:16.220261"
 }
