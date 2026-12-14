@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:14.619681",
+      "time": "2026-12-14T13:43:50.399142",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:14.720518",
-      "heat": 950,
-      "category": "tech"
-    },
-    {
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "source": "Hacker News",
-      "time": "2026-12-13T13:02:14.812725",
+      "time": "2026-12-14T13:43:50.738811",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:14.891721",
+      "time": "2026-12-14T13:43:50.871584",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:14.974897",
+      "time": "2026-12-14T13:43:51.077325",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:15.073957",
+      "time": "2026-12-14T13:43:51.291033",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "url": "https://clackety.hunvreus.workers.dev/",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:15.162912",
+      "time": "2026-12-14T13:43:51.423827",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:15.240722",
+      "time": "2026-12-14T13:43:51.534564",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "title": "Strudel Flow: a flow-based musical sequencer",
+      "url": "https://xyflow.com/strudel-flow",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:15.325966",
+      "time": "2026-12-14T13:43:51.637284",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Periodic Table of Endangered Elements",
-      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+      "title": "Loading the Dice in SQLite",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
       "source": "Hacker News",
-      "time": "2026-12-13T13:02:15.410993",
+      "time": "2026-12-14T13:43:51.764834",
       "heat": 550,
+      "category": "tech"
+    },
+    {
+      "title": "philschmidd/veyra-wallet",
+      "url": "https://github.com/philschmidd/veyra-wallet",
+      "source": "GitHub",
+      "time": "2026-12-14T13:43:52.772656",
+      "heat": 429,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-13T13:02:16.220261"
+  "updated_at": "2026-12-14T13:43:52.773289"
 }
