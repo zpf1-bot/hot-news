@@ -1,4 +1,13 @@
 {
-  "news": [],
-  "updated_at": "2026-12-15T19:20:07.238501"
+  "news": [
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "source": "Hacker News",
+      "time": "2026-12-16T11:38:16.596037",
+      "heat": 600,
+      "category": "tech"
+    }
+  ],
+  "updated_at": "2026-12-16T11:38:17.661471"
 }

@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "source": "GitHub",
-      "time": "2026-12-15T19:20:07.237833",
-      "heat": 5018,
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "Hacker News",
+      "time": "2026-12-16T11:38:15.569989",
+      "heat": 1000,
+      "category": "tech"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "source": "Hacker News",
+      "time": "2026-12-16T11:38:15.721627",
+      "heat": 950,
+      "category": "tech"
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "time": "2026-12-16T11:38:15.817037",
+      "heat": 900,
       "category": "tech"
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.086442",
-      "heat": 1000,
-      "category": "tech"
-    },
-    {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.209827",
-      "heat": 950,
-      "category": "tech"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.356188",
-      "heat": 900,
-      "category": "tech"
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.518189",
+      "time": "2026-12-16T11:38:15.978639",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.702348",
+      "time": "2026-12-16T11:38:16.114830",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
       "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.829580",
+      "time": "2026-12-16T11:38:16.233953",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
       "source": "Hacker News",
-      "time": "2026-12-15T19:20:05.950983",
+      "time": "2026-12-16T11:38:16.328702",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
       "source": "Hacker News",
-      "time": "2026-12-15T19:20:06.087277",
+      "time": "2026-12-16T11:38:16.434124",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "SoundSource 6.3 and New macOS Permissions",
-      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
       "source": "Hacker News",
-      "time": "2026-12-15T19:20:06.227804",
+      "time": "2026-12-16T11:38:16.596037",
       "heat": 600,
+      "category": "tech"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "time": "2026-12-16T11:38:16.727155",
+      "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-15T19:20:07.237936"
+  "updated_at": "2026-12-16T11:38:17.660966"
 }
