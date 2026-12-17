@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:15.569989",
+      "time": "2026-12-17T05:33:51.887068",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:15.721627",
+      "time": "2026-12-17T05:33:52.020744",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:15.817037",
+      "time": "2026-12-17T05:33:52.163996",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:15.978639",
+      "time": "2026-12-17T05:33:52.303607",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.114830",
+      "time": "2026-12-17T05:33:52.443758",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.233953",
+      "time": "2026-12-17T05:33:52.587618",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.328702",
+      "time": "2026-12-17T05:33:52.712429",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.434124",
+      "time": "2026-12-17T05:33:52.850646",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "title": "Pixel Art for an Incompetent Artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.596037",
+      "time": "2026-12-17T05:33:52.998789",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.727155",
+      "time": "2026-12-17T05:33:53.145770",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-16T11:38:17.660966"
+  "updated_at": "2026-12-17T05:33:53.935506"
 }

@@ -1,13 +1,29 @@
 {
   "news": [
     {
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "source": "Hacker News",
-      "time": "2026-12-16T11:38:16.596037",
-      "heat": 600,
+      "title": "biomklfasery/stock-valuation",
+      "url": "https://github.com/biomklfasery/stock-valuation",
+      "source": "GitHub",
+      "time": "2026-12-17T05:33:53.935414",
+      "heat": 16,
+      "category": "tech"
+    },
+    {
+      "title": "hawerjamon/ai-stock-picker",
+      "url": "https://github.com/hawerjamon/ai-stock-picker",
+      "source": "GitHub",
+      "time": "2026-12-17T05:33:53.935415",
+      "heat": 15,
+      "category": "tech"
+    },
+    {
+      "title": "casoukmilert/swing-trading",
+      "url": "https://github.com/casoukmilert/swing-trading",
+      "source": "GitHub",
+      "time": "2026-12-17T05:33:53.935416",
+      "heat": 14,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-16T11:38:17.661471"
+  "updated_at": "2026-12-17T05:33:53.936056"
 }
