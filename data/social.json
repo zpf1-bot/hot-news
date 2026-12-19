@@ -1,4 +1,13 @@
 {
-  "news": [],
-  "updated_at": "2026-12-18T04:58:13.654958"
+  "news": [
+    {
+      "title": "yudhaharsanto/3d-city-journeys-v3",
+      "url": "https://github.com/yudhaharsanto/3d-city-journeys-v3",
+      "source": "GitHub",
+      "time": "2026-12-19T04:51:38.638880",
+      "heat": 4,
+      "category": "tech"
+    }
+  ],
+  "updated_at": "2026-12-19T04:51:38.639809"
 }

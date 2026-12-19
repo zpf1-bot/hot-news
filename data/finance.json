@@ -1,13 +1,4 @@
 {
-  "news": [
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "source": "Hacker News",
-      "time": "2026-12-18T04:58:12.775212",
-      "heat": 600,
-      "category": "tech"
-    }
-  ],
-  "updated_at": "2026-12-18T04:58:13.654764"
+  "news": [],
+  "updated_at": "2026-12-19T04:51:38.639620"
 }
