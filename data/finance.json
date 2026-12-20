@@ -1,4 +1,13 @@
 {
-  "news": [],
-  "updated_at": "2026-12-19T04:51:38.639620"
+  "news": [
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "time": "2026-12-20T04:40:37.571212",
+      "heat": 850,
+      "category": "tech"
+    }
+  ],
+  "updated_at": "2026-12-20T04:40:38.929335"
 }
