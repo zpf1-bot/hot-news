@@ -1,13 +1,29 @@
 {
   "news": [
     {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "Hacker News",
-      "time": "2026-12-20T04:40:37.571212",
+      "time": "2026-12-21T05:09:46.158295",
+      "heat": 950,
+      "category": "tech"
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "source": "Hacker News",
+      "time": "2026-12-21T05:09:46.394964",
       "heat": 850,
+      "category": "tech"
+    },
+    {
+      "title": "stark4x/Alpha_Arena_Trading_System",
+      "url": "https://github.com/stark4x/Alpha_Arena_Trading_System",
+      "source": "GitHub",
+      "time": "2026-12-21T05:09:48.663461",
+      "heat": 5,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-20T04:40:38.929335"
+  "updated_at": "2026-12-21T05:09:48.664106"
 }
