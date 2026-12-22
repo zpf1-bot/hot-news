@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:46.051058",
+      "time": "2026-12-22T06:26:27.004676",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:46.158295",
+      "time": "2026-12-22T06:26:27.089435",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:46.253702",
+      "time": "2026-12-22T06:26:27.170309",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:46.394964",
+      "time": "2026-12-22T06:26:27.251699",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:46.522353",
+      "time": "2026-12-22T06:26:27.334697",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:46.859219",
+      "time": "2026-12-22T06:26:27.417791",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:47.061097",
+      "time": "2026-12-22T06:26:27.548966",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:47.189210",
+      "time": "2026-12-22T06:26:27.639748",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:47.376284",
+      "time": "2026-12-22T06:26:27.729411",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
       "source": "Hacker News",
-      "time": "2026-12-21T05:09:47.567110",
+      "time": "2026-12-22T06:26:27.810972",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-21T05:09:48.663569"
+  "updated_at": "2026-12-22T06:26:28.536581"
 }
