@@ -1,29 +1,13 @@
 {
   "news": [
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "WLBR is born: help us fund GIMP",
+      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
       "source": "Hacker News",
-      "time": "2026-12-22T06:26:27.089435",
+      "time": "2026-12-23T05:44:57.724911",
       "heat": 950,
-      "category": "tech"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News",
-      "time": "2026-12-22T06:26:27.548966",
-      "heat": 700,
-      "category": "tech"
-    },
-    {
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "source": "Hacker News",
-      "time": "2026-12-22T06:26:27.810972",
-      "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-22T06:26:28.537256"
+  "updated_at": "2026-12-23T05:45:00.501682"
 }
