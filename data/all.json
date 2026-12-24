@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:57.626608",
+      "time": "2026-12-24T05:48:03.654521",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "WLBR is born: help us fund GIMP",
-      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:57.724911",
+      "time": "2026-12-24T05:48:03.762183",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:57.824419",
+      "time": "2026-12-24T05:48:03.859114",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:57.923047",
+      "time": "2026-12-24T05:48:03.953574",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:58.027030",
+      "time": "2026-12-24T05:48:04.059084",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:58.122203",
+      "time": "2026-12-24T05:48:04.156137",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:58.216772",
+      "time": "2026-12-24T05:48:04.258550",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:58.880701",
+      "time": "2026-12-24T05:48:04.378979",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:58.977510",
+      "time": "2026-12-24T05:48:04.487153",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "The bitter lesson is still upon us",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "source": "Hacker News",
-      "time": "2026-12-23T05:44:59.074056",
+      "time": "2026-12-24T05:48:04.580490",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-23T05:45:00.500989"
+  "updated_at": "2026-12-24T05:48:05.686469"
 }
