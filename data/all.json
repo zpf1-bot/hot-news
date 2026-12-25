@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:03.654521",
+      "time": "2026-12-25T05:39:01.609700",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:03.762183",
+      "time": "2026-12-25T05:39:01.828467",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:03.859114",
+      "time": "2026-12-25T05:39:02.093145",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:03.953574",
+      "time": "2026-12-25T05:39:02.249665",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:04.059084",
+      "time": "2026-12-25T05:39:02.436407",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:04.156137",
+      "time": "2026-12-25T05:39:02.559330",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:04.258550",
+      "time": "2026-12-25T05:39:02.679362",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:04.378979",
+      "time": "2026-12-25T05:39:02.796553",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "I Stand with ASML",
-      "url": "https://lithowar.com/stand-with-asml/",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:04.487153",
+      "time": "2026-12-25T05:39:02.920258",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
       "source": "Hacker News",
-      "time": "2026-12-24T05:48:04.580490",
+      "time": "2026-12-25T05:39:03.044020",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-24T05:48:05.686469"
+  "updated_at": "2026-12-25T05:39:03.730948"
 }
