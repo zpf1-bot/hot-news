@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:01.609700",
+      "time": "2026-12-26T05:33:54.361499",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:01.828467",
+      "time": "2026-12-26T05:33:54.473013",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:02.093145",
+      "time": "2026-12-26T05:33:54.583242",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:02.249665",
+      "time": "2026-12-26T05:33:54.713372",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:02.436407",
+      "time": "2026-12-26T05:33:54.825006",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:02.559330",
+      "time": "2026-12-26T05:33:54.938901",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:02.679362",
+      "time": "2026-12-26T05:33:55.046202",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:02.796553",
+      "time": "2026-12-26T05:33:55.164728",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
       "source": "Hacker News",
-      "time": "2026-12-25T05:39:03.044020",
-      "heat": 550,
+      "time": "2026-12-26T05:33:55.285657",
+      "heat": 600,
       "category": "tech"
     },
     {
-      "title": "yaojingang/GEOInflow-Lite",
-      "url": "https://github.com/yaojingang/GEOInflow-Lite",
-      "source": "GitHub",
-      "time": "2026-12-25T05:39:03.730851",
-      "heat": 16,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "source": "Hacker News",
+      "time": "2026-12-26T05:33:55.415043",
+      "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-25T05:39:03.731322"
+  "updated_at": "2026-12-26T05:33:56.068034"
 }
