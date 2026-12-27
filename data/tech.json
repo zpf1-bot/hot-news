@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:54.361499",
+      "time": "2026-12-27T05:24:38.679118",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:54.473013",
+      "time": "2026-12-27T05:24:38.755278",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:54.583242",
+      "time": "2026-12-27T05:24:38.831972",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:54.713372",
+      "time": "2026-12-27T05:24:38.897678",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:54.825006",
+      "time": "2026-12-27T05:24:39.494439",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:54.938901",
-      "heat": 750,
-      "category": "tech"
-    },
-    {
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
-      "source": "Hacker News",
-      "time": "2026-12-26T05:33:55.046202",
+      "time": "2026-12-27T05:24:40.012627",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://github.com/zhengnanli/round-gauge",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:55.164728",
+      "time": "2026-12-27T05:24:40.098892",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Goodbye, Indie Hacking",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/",
       "source": "Hacker News",
-      "time": "2026-12-26T05:33:55.285657",
-      "heat": 600,
+      "time": "2026-12-27T05:24:40.253644",
+      "heat": 550,
       "category": "tech"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "source": "Hacker News",
-      "time": "2026-12-26T05:33:55.415043",
-      "heat": 550,
+      "title": "HFZL4444/agy-bili",
+      "url": "https://github.com/HFZL4444/agy-bili",
+      "source": "GitHub",
+      "time": "2026-12-27T05:24:40.797135",
+      "heat": 17,
+      "category": "tech"
+    },
+    {
+      "title": "tunahanlab/tasarim-panelim",
+      "url": "https://github.com/tunahanlab/tasarim-panelim",
+      "source": "GitHub",
+      "time": "2026-12-27T05:24:40.797147",
+      "heat": 9,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-26T05:33:56.068034"
+  "updated_at": "2026-12-27T05:24:40.797651"
 }

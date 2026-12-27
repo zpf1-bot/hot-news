@@ -1,13 +1,29 @@
 {
   "news": [
     {
-      "title": "windeconomicsouk/solara-executor",
-      "url": "https://github.com/windeconomicsouk/solara-executor",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "source": "Hacker News",
+      "time": "2026-12-27T05:24:39.921022",
+      "heat": 750,
+      "category": "tech"
+    },
+    {
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "time": "2026-12-27T05:24:40.168646",
+      "heat": 600,
+      "category": "tech"
+    },
+    {
+      "title": "pelifether/genealogia-skill-do-felipe",
+      "url": "https://github.com/pelifether/genealogia-skill-do-felipe",
       "source": "GitHub",
-      "time": "2026-12-26T05:33:56.067605",
-      "heat": 76,
+      "time": "2026-12-27T05:24:40.797150",
+      "heat": 6,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-26T05:33:56.068226"
+  "updated_at": "2026-12-27T05:24:40.797983"
 }
