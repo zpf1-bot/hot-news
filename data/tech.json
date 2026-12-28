@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:38.679118",
+      "time": "2026-12-28T05:53:47.819252",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:38.755278",
+      "time": "2026-12-28T05:53:47.882304",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "New Model Decay",
-      "url": "https://jeremycai.com/writing/new-model-decay",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:38.831972",
+      "time": "2026-12-28T05:53:47.945503",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:38.897678",
+      "time": "2026-12-28T05:53:48.007569",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:39.494439",
+      "time": "2026-12-28T05:53:48.076546",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:40.012627",
+      "time": "2026-12-28T05:53:48.141357",
+      "heat": 750,
+      "category": "tech"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "time": "2026-12-28T05:53:48.210260",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:40.098892",
+      "time": "2026-12-28T05:53:48.280747",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
-      "time": "2026-12-27T05:24:40.253644",
+      "time": "2026-12-28T05:53:48.353374",
+      "heat": 600,
+      "category": "tech"
+    },
+    {
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "source": "Hacker News",
+      "time": "2026-12-28T05:53:48.417820",
       "heat": 550,
-      "category": "tech"
-    },
-    {
-      "title": "HFZL4444/agy-bili",
-      "url": "https://github.com/HFZL4444/agy-bili",
-      "source": "GitHub",
-      "time": "2026-12-27T05:24:40.797135",
-      "heat": 17,
-      "category": "tech"
-    },
-    {
-      "title": "tunahanlab/tasarim-panelim",
-      "url": "https://github.com/tunahanlab/tasarim-panelim",
-      "source": "GitHub",
-      "time": "2026-12-27T05:24:40.797147",
-      "heat": 9,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-27T05:24:40.797651"
+  "updated_at": "2026-12-28T05:53:49.045711"
 }
