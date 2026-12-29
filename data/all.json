@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:47.819252",
+      "time": "2026-12-29T06:52:50.202317",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:47.882304",
+      "time": "2026-12-29T06:52:50.297412",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "title": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:47.945503",
+      "time": "2026-12-29T06:52:50.404808",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.007569",
+      "time": "2026-12-29T06:52:50.508987",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.076546",
+      "time": "2026-12-29T06:52:50.612179",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.141357",
+      "time": "2026-12-29T06:52:50.706109",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.210260",
+      "time": "2026-12-29T06:52:50.803902",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.280747",
+      "time": "2026-12-29T06:52:50.904110",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.353374",
+      "time": "2026-12-29T06:52:50.999163",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
-      "time": "2026-12-28T05:53:48.417820",
+      "time": "2026-12-29T06:52:51.104150",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-28T05:53:49.045453"
+  "updated_at": "2026-12-29T06:52:52.097228"
 }
