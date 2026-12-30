@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.202317",
+      "time": "2026-12-30T05:55:56.218197",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "rm -rf /usr (2011)",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.297412",
+      "time": "2026-12-30T05:55:56.299174",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "AI Is Making Everything Sound the Same",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.404808",
+      "time": "2026-12-30T05:55:56.383105",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.508987",
+      "time": "2026-12-30T05:55:56.466593",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.612179",
+      "time": "2026-12-30T05:55:56.547823",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.706109",
+      "time": "2026-12-30T05:55:56.627530",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.803902",
+      "time": "2026-12-30T05:55:56.707325",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.904110",
+      "time": "2026-12-30T05:55:56.784716",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:50.999163",
+      "time": "2026-12-30T05:55:56.879683",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
       "source": "Hacker News",
-      "time": "2026-12-29T06:52:51.104150",
+      "time": "2026-12-30T05:55:56.960333",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-29T06:52:52.097228"
+  "updated_at": "2026-12-30T05:55:57.583436"
 }
