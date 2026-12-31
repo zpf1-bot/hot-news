@@ -1,21 +1,4 @@
 {
-  "news": [
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.383105",
-      "heat": 900,
-      "category": "tech"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.627530",
-      "heat": 750,
-      "category": "tech"
-    }
-  ],
-  "updated_at": "2026-12-30T05:55:57.584307"
+  "news": [],
+  "updated_at": "2026-12-31T05:57:20.826454"
 }

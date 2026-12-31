@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.218197",
+      "time": "2026-12-31T05:57:18.959832",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.299174",
+      "time": "2026-12-31T05:57:19.100569",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "We live in a poorly written sci-fi movie",
+      "url": "https://galshaya.com/sci-fi",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.383105",
+      "time": "2026-12-31T05:57:19.196327",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.466593",
+      "time": "2026-12-31T05:57:19.335757",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "France's National Assembly website defaced",
-      "url": "https://www.assemblee-nationale.fr/",
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.547823",
+      "time": "2026-12-31T05:57:19.465677",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.627530",
+      "time": "2026-12-31T05:57:19.599185",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.707325",
+      "time": "2026-12-31T05:57:19.731708",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.784716",
+      "time": "2026-12-31T05:57:19.848466",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.879683",
+      "time": "2026-12-31T05:57:19.979403",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
-      "time": "2026-12-30T05:55:56.960333",
+      "time": "2026-12-31T05:57:20.098404",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-30T05:55:57.583436"
+  "updated_at": "2026-12-31T05:57:20.825778"
 }
