@@ -1,85 +1,85 @@
 {
   "news": [
     {
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:18.959832",
+      "time": "2027-01-01T06:25:39.002254",
       "heat": 1000,
       "category": "tech"
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.100569",
+      "time": "2027-01-01T06:25:39.119118",
       "heat": 950,
       "category": "tech"
     },
     {
-      "title": "We live in a poorly written sci-fi movie",
-      "url": "https://galshaya.com/sci-fi",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.196327",
+      "time": "2027-01-01T06:25:39.239007",
       "heat": 900,
       "category": "tech"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.335757",
+      "time": "2027-01-01T06:25:39.366042",
       "heat": 850,
       "category": "tech"
     },
     {
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.465677",
+      "time": "2027-01-01T06:25:39.486382",
       "heat": 800,
       "category": "tech"
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.599185",
+      "time": "2027-01-01T06:25:39.610894",
       "heat": 750,
       "category": "tech"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.731708",
+      "time": "2027-01-01T06:25:39.735494",
       "heat": 700,
       "category": "tech"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.848466",
+      "time": "2027-01-01T06:25:39.849904",
       "heat": 650,
       "category": "tech"
     },
     {
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:19.979403",
+      "time": "2027-01-01T06:25:39.969219",
       "heat": 600,
       "category": "tech"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
       "source": "Hacker News",
-      "time": "2026-12-31T05:57:20.098404",
+      "time": "2027-01-01T06:25:40.075047",
       "heat": 550,
       "category": "tech"
     }
   ],
-  "updated_at": "2026-12-31T05:57:20.825778"
+  "updated_at": "2027-01-01T06:25:40.778350"
 }
