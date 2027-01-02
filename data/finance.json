@@ -1,4 +1,21 @@
 {
-  "news": [],
-  "updated_at": "2027-01-01T06:25:40.778883"
+  "news": [
+    {
+      "title": "PestoPost/claude-marketing-skills",
+      "url": "https://github.com/PestoPost/claude-marketing-skills",
+      "source": "GitHub",
+      "time": "2027-01-02T05:48:09.397166",
+      "heat": 36,
+      "category": "tech"
+    },
+    {
+      "title": "lsy666121/quant-strategy-catalog",
+      "url": "https://github.com/lsy666121/quant-strategy-catalog",
+      "source": "GitHub",
+      "time": "2027-01-02T05:48:09.397168",
+      "heat": 19,
+      "category": "tech"
+    }
+  ],
+  "updated_at": "2027-01-02T05:48:09.397788"
 }
